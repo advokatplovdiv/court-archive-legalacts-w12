@@ -1,0 +1,16 @@
+{
+ "repo": "advokatplovdiv/court-archive-legalacts-w12",
+ "updated": "2026-12-15 16:39 UTC",
+ "tasks": [
+  {
+   "court": "os_pazardzhik",
+   "label": "ОС Пазарджик",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "върви",
+   "at": "2020 вид 05 № 502",
+   "decisions": 217,
+   "other": 96
+  }
+ ]
+}

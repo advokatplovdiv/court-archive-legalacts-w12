@@ -1,0 +1,11 @@
+{
+ "task": 0,
+ "year_i": 0,
+ "kind_i": 0,
+ "n": 502,
+ "misses": 3,
+ "done_tasks": [],
+ "blocked_runs": 0,
+ "disc": 1,
+ "cycle_reqs": 831
+}
