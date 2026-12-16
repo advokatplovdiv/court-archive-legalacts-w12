@@ -7,7 +7,7 @@
  "done_tasks": [],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 1049,
+ "cycle_reqs": 1281,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
@@ -29,7 +29,7 @@
     "acts": 14
    },
    "2017": {
-    "probed": 72,
+    "probed": 132,
     "found_cases": 12,
     "acts": 12
    },
@@ -44,5 +44,12 @@
     "acts": 18
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2017,
+   "01"
+  ]
+ ],
+ "vi": 1
 }
