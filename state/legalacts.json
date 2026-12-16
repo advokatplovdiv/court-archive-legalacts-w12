@@ -7,6 +7,30 @@
  "done_tasks": [],
  "blocked_runs": 0,
  "disc": 1,
- "cycle_reqs": 1400,
- "pause_until": 1797403345.6798635
+ "cycle_reqs": 0,
+ "pause_until": 0,
+ "gapq": [
+  [
+   0,
+   2019
+  ],
+  [
+   0,
+   2018
+  ],
+  [
+   0,
+   2017
+  ]
+ ],
+ "gapv": 1,
+ "gapstats": {
+  "os_pazardzhik": {
+   "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  }
+ }
 }
