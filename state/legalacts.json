@@ -7,14 +7,9 @@
  "done_tasks": [],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 908,
+ "cycle_reqs": 1208,
  "pause_until": 0,
- "gapq": [
-  [
-   0,
-   2016
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_pazardzhik": {
@@ -37,6 +32,11 @@
     "probed": 72,
     "found_cases": 12,
     "acts": 12
+   },
+   "2016": {
+    "probed": 102,
+    "found_cases": 13,
+    "acts": 13
    }
   }
  }
