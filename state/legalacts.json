@@ -11,12 +11,7 @@
  "disc": 0,
  "cycle_reqs": 1162,
  "pause_until": 0,
- "gapq": [
-  [
-   1,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_pazardzhik": {
@@ -53,6 +48,11 @@
   },
   "adms_blagoevgrad": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
