@@ -11,12 +11,7 @@
  "disc": 0,
  "cycle_reqs": 677,
  "pause_until": 0,
- "gapq": [
-  [
-   1,
-   2017
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_pazardzhik": {
@@ -63,6 +58,11 @@
     "acts": 0
    },
    "2018": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2017": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
