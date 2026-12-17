@@ -2,14 +2,14 @@
  "task": 1,
  "year_i": 5,
  "kind_i": 0,
- "n": 371,
- "misses": 0,
+ "n": 468,
+ "misses": 1,
  "done_tasks": [
   "os_pazardzhik"
  ],
  "blocked_runs": 0,
  "disc": 1,
- "cycle_reqs": 540,
+ "cycle_reqs": 1274,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
