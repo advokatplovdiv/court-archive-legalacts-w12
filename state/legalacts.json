@@ -2,15 +2,15 @@
  "task": 1,
  "year_i": 4,
  "kind_i": 0,
- "n": 487,
+ "n": 509,
  "misses": 0,
  "done_tasks": [
   "os_pazardzhik"
  ],
  "blocked_runs": 0,
  "disc": 1,
- "cycle_reqs": 1270,
- "pause_until": 0,
+ "cycle_reqs": 1400,
+ "pause_until": 1797506063.7232609,
  "gapq": [],
  "gapv": 1,
  "gapstats": {
