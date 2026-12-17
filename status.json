@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w12",
- "updated": "2026-12-17 21:36 UTC",
+ "updated": "2026-12-17 21:43 UTC",
  "tasks": [
   {
    "court": "os_pazardzhik",
@@ -21,36 +21,6 @@
    "at": "",
    "decisions": 2133,
    "other": 6302
-  },
-  {
-   "court": "adms_ruse",
-   "label": "АдмС Русе",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "върви",
-   "at": "2020 вид 07 № 551",
-   "decisions": 229,
-   "other": 142
-  },
-  {
-   "court": "adms_shumen",
-   "label": "АдмС Шумен",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_vratsa",
-   "label": "АдмС Враца",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
   }
  ]
 }

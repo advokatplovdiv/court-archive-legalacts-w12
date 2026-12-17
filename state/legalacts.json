@@ -10,8 +10,8 @@
  ],
  "blocked_runs": 0,
  "disc": 1,
- "cycle_reqs": 1400,
- "pause_until": 1797543786.1188698,
+ "cycle_reqs": 0,
+ "pause_until": 0,
  "gapq": [],
  "gapv": 1,
  "gapstats": {
