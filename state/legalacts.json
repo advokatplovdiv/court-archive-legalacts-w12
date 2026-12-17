@@ -9,7 +9,7 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 129,
+ "cycle_reqs": 353,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
@@ -78,5 +78,16 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2020,
+   "07"
+  ],
+  [
+   2020,
+   "06"
+  ]
+ ],
+ "vi": 2
 }
