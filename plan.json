@@ -1,7 +1,4 @@
 [
  {"court": "os_pazardzhik", "label": "ОС Пазарджик", "code": "DC520", "phase": 1, "kinds": ["05", "01", "09"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 2207, "miss": {"05": 50}},
- {"court": "adms_blagoevgrad", "label": "АдмС Благоевград", "code": "AD703", "phase": 1, "kinds": ["07", "06"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 2276, "last_act_year": 2022},
- {"court": "adms_ruse", "label": "АдмС Русе", "code": "AD720", "phase": 1, "kinds": ["07", "06"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 1335},
- {"court": "adms_shumen", "label": "АдмС Шумен", "code": "AD727", "phase": 1, "kinds": ["07", "06"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 910},
- {"court": "adms_vratsa", "label": "АдмС Враца", "code": "AD708", "phase": 1, "kinds": ["07", "06"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 885}
+ {"court": "adms_blagoevgrad", "label": "АдмС Благоевград", "code": "AD703", "phase": 1, "kinds": ["07", "06"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 2276, "last_act_year": 2022}
 ]
