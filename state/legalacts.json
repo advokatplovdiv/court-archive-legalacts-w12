@@ -1,6 +1,6 @@
 {
  "task": 2,
- "year_i": 3,
+ "year_i": 4,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -10,9 +10,14 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 665,
+ "cycle_reqs": 889,
  "pause_until": 0,
- "gapq": [],
+ "gapq": [
+  [
+   2,
+   2011
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_pazardzhik": {
