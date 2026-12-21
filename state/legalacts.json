@@ -12,12 +12,7 @@
  "disc": 0,
  "cycle_reqs": 212,
  "pause_until": 0,
- "gapq": [
-  [
-   2,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_pazardzhik": {
@@ -79,6 +74,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "as_veliko_tarnovo": {
+   "2014": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
