@@ -11,8 +11,8 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 1400,
- "pause_until": 1797923357.5578446,
+ "cycle_reqs": 385,
+ "pause_until": 0,
  "gapq": [
   [
    3,
@@ -58,9 +58,9 @@
     "acts": 26
    },
    "2013": {
-    "probed": 33,
-    "found_cases": 0,
-    "acts": 0
+    "probed": 161,
+    "found_cases": 10,
+    "acts": 10
    }
   },
   "adms_blagoevgrad": {
@@ -833,5 +833,5 @@
    202
   ]
  ],
- "gi": 33
+ "gi": 161
 }
