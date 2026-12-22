@@ -11,14 +11,9 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 870,
+ "cycle_reqs": 1050,
  "pause_until": 0,
- "gapq": [
-  [
-   3,
-   2012
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_pazardzhik": {
@@ -61,6 +56,11 @@
     "probed": 177,
     "found_cases": 19,
     "acts": 19
+   },
+   "2012": {
+    "probed": 58,
+    "found_cases": 10,
+    "acts": 10
    }
   },
   "adms_blagoevgrad": {
