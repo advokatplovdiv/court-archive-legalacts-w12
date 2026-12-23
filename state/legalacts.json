@@ -1,9 +1,9 @@
 {
  "task": 5,
  "year_i": 0,
- "kind_i": 0,
- "n": 243,
- "misses": 0,
+ "kind_i": 1,
+ "n": 104,
+ "misses": 32,
  "done_tasks": [
   "os_pazardzhik",
   "adms_blagoevgrad",
@@ -13,7 +13,7 @@
  ],
  "blocked_runs": 0,
  "disc": 1,
- "cycle_reqs": 474,
+ "cycle_reqs": 1094,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
