@@ -13,14 +13,9 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 1275,
+ "cycle_reqs": 1295,
  "pause_until": 0,
- "gapq": [
-  [
-   5,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_pazardzhik": {
@@ -164,6 +159,13 @@
     "probed": 194,
     "found_cases": 13,
     "acts": 14
+   }
+  },
+  "os_montana": {
+   "2014": {
+    "probed": 7,
+    "found_cases": 1,
+    "acts": 1
    }
   }
  }
