@@ -2,8 +2,8 @@
  "task": 4,
  "year_i": 3,
  "kind_i": 1,
- "n": 1,
- "misses": 0,
+ "n": 780,
+ "misses": 26,
  "done_tasks": [
   "os_pazardzhik",
   "adms_blagoevgrad",
@@ -11,8 +11,8 @@
   "os_pazardzhik"
  ],
  "blocked_runs": 0,
- "disc": 0,
- "cycle_reqs": 613,
+ "disc": 1,
+ "cycle_reqs": 1134,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
