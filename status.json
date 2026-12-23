@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w12",
- "updated": "2026-12-23 10:12 UTC",
+ "updated": "2026-12-23 10:42 UTC",
  "tasks": [
   {
    "court": "os_pazardzhik",
@@ -48,9 +48,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2011 вид 05 № 221",
-   "decisions": 1813,
-   "other": 1145
+   "at": "2011 вид 05 № 467",
+   "decisions": 1926,
+   "other": 1229
   },
   {
    "court": "os_montana",
