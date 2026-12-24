@@ -13,13 +13,9 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 1400,
- "pause_until": 1798084339.6801522,
+ "cycle_reqs": 18,
+ "pause_until": 0,
  "gapq": [
-  [
-   5,
-   2014
-  ],
   [
    5,
    2013
@@ -184,7 +180,7 @@
   },
   "os_montana": {
    "2014": {
-    "probed": 7,
+    "probed": 13,
     "found_cases": 1,
     "acts": 1
    },
