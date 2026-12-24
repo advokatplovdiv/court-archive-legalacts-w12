@@ -15,12 +15,7 @@
  "disc": 0,
  "cycle_reqs": 69,
  "pause_until": 0,
- "gapq": [
-  [
-   5,
-   2010
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_pazardzhik": {
