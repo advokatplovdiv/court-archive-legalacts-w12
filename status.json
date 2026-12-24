@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w12",
- "updated": "2026-12-24 04:09 UTC",
+ "updated": "2026-12-24 04:40 UTC",
  "tasks": [
   {
    "court": "os_pazardzhik",
@@ -57,7 +57,7 @@
    "label": "ОС Монтана",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 948,
    "other": 467
@@ -67,10 +67,10 @@
    "label": "СГС",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 05 № 260",
+   "decisions": 58,
+   "other": 70
   },
   {
    "court": "adms_kyustendil",

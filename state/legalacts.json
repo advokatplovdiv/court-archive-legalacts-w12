@@ -1,19 +1,20 @@
 {
- "task": 5,
- "year_i": 5,
+ "task": 6,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 260,
+ "misses": 5,
  "done_tasks": [
   "os_pazardzhik",
   "adms_blagoevgrad",
   "as_veliko_tarnovo",
   "os_pazardzhik",
-  "os_vratsa"
+  "os_vratsa",
+  "os_montana"
  ],
  "blocked_runs": 0,
- "disc": 0,
- "cycle_reqs": 293,
+ "disc": 1,
+ "cycle_reqs": 910,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
@@ -188,36 +189,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2014,
-   "09"
-  ],
-  [
-   2013,
-   "09"
-  ],
-  [
-   2012,
-   "09"
-  ],
-  [
-   2011,
-   "09"
-  ],
-  [
-   2010,
-   "05"
-  ],
-  [
-   2010,
-   "01"
-  ],
-  [
-   2010,
-   "09"
-  ]
- ],
- "vi": 7
+ }
 }
