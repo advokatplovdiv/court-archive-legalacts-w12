@@ -2,8 +2,8 @@
  "task": 6,
  "year_i": 0,
  "kind_i": 2,
- "n": 2991,
- "misses": 2,
+ "n": 3179,
+ "misses": 18,
  "done_tasks": [
   "os_pazardzhik",
   "adms_blagoevgrad",
@@ -12,9 +12,9 @@
   "os_vratsa",
   "os_montana"
  ],
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "disc": 1,
- "cycle_reqs": 0,
+ "cycle_reqs": 504,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
