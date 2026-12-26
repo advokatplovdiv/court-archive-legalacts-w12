@@ -1,9 +1,9 @@
 {
  "task": 6,
- "year_i": 0,
- "kind_i": 2,
- "n": 8639,
- "misses": 6,
+ "year_i": 1,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_pazardzhik",
   "adms_blagoevgrad",
@@ -13,10 +13,15 @@
   "os_montana"
  ],
  "blocked_runs": 0,
- "disc": 1,
- "cycle_reqs": 1400,
- "pause_until": 1798312359.235512,
- "gapq": [],
+ "disc": 0,
+ "cycle_reqs": 439,
+ "pause_until": 0,
+ "gapq": [
+  [
+   6,
+   2014
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_pazardzhik": {
