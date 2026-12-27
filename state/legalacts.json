@@ -14,7 +14,7 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 474,
+ "cycle_reqs": 1019,
  "pause_until": 0,
  "gapq": [
   [
@@ -196,9 +196,9 @@
   },
   "sgs": {
    "2014": {
-    "probed": 1413,
-    "found_cases": 169,
-    "acts": 170
+    "probed": 1594,
+    "found_cases": 182,
+    "acts": 183
    }
   }
  },
@@ -53548,5 +53548,5 @@
    8687
   ]
  ],
- "gi": 1413
+ "gi": 1594
 }
