@@ -2,7 +2,7 @@
  "task": 6,
  "year_i": 1,
  "kind_i": 0,
- "n": 10264,
+ "n": 10500,
  "misses": 6,
  "done_tasks": [
   "os_pazardzhik",
@@ -14,7 +14,7 @@
  ],
  "blocked_runs": 0,
  "disc": 1,
- "cycle_reqs": 453,
+ "cycle_reqs": 1012,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
