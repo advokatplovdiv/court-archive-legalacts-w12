@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w12",
- "updated": "2026-12-31 13:11 UTC",
+ "updated": "2026-12-31 13:43 UTC",
  "tasks": [
   {
    "court": "os_pazardzhik",
@@ -68,9 +68,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2013 вид 09 № 5994",
-   "decisions": 11164,
-   "other": 7597
+   "at": "2013 вид 09 № 6163",
+   "decisions": 11173,
+   "other": 7605
   },
   {
    "court": "adms_kyustendil",
