@@ -14,7 +14,7 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 412,
+ "cycle_reqs": 892,
  "pause_until": 0,
  "gapq": [
   [
@@ -201,9 +201,9 @@
     "acts": 1118
    },
    "2013": {
-    "probed": 1990,
-    "found_cases": 185,
-    "acts": 186
+    "probed": 2150,
+    "found_cases": 201,
+    "acts": 202
    }
   }
  },
@@ -38153,5 +38153,5 @@
    8532
   ]
  ],
- "gi": 1990
+ "gi": 2150
 }
